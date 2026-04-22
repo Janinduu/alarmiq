@@ -1,0 +1,15 @@
+fastapi>=0.115.0
+uvicorn>=0.32.0
+mcp>=1.9.0
+httpx>=0.28.0
+PyJWT>=2.10.0
+
+# LLM reasoning (Day 3)
+google-genai>=0.3.0
+python-dotenv>=1.0.0
+# GitHub Models backend (Day 3.5) — free-tier alternative to Gemini
+openai>=1.50.0
+
+# Eval harness (Day 3.5)
+pytest>=8.0.0
+pytest-asyncio>=0.24.0

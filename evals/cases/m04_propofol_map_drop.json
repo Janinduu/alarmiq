@@ -1,0 +1,281 @@
+{
+  "id": "m04_propofol_map_drop",
+  "description": "Propofol sedation; MAP dropped from 74 to 59 mmHg over the last hour.",
+  "alarm": {
+    "parameter": "map",
+    "triggered_value": 59.0,
+    "alarm_threshold": 65.0,
+    "alarm_type": "low"
+  },
+  "vital_trend": {
+    "parameter": "map",
+    "loinc": "8478-0",
+    "display": "Mean arterial pressure",
+    "unit": "mm[Hg]",
+    "lookback_hours": 4,
+    "observation_count": 41,
+    "observations_returned": 41,
+    "observations": [
+      {
+        "timestamp": "2026-04-22T02:39:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:44:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:49:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:54:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:59:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:04:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:09:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:14:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:19:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:24:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:29:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:34:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:39:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:44:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:49:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:54:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:59:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:04:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:09:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:14:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:19:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:24:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:29:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:34:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:39:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:44:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:49:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:54:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:59:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:04:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:09:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:14:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:19:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:24:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:29:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:34:45Z",
+        "value": 74.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:39:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:54:45Z",
+        "value": 68.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:09:45Z",
+        "value": 64.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:24:45Z",
+        "value": 61.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:39:45Z",
+        "value": 59.0,
+        "status": "final"
+      }
+    ],
+    "summary": {
+      "mean": 72.88,
+      "min": 59.0,
+      "max": 74.0,
+      "first": 74.0,
+      "latest": 59.0,
+      "trend": "falling",
+      "alarm_breach_count": 1,
+      "earliest_timestamp": "2026-04-22T02:39:45Z",
+      "latest_timestamp": "2026-04-22T06:39:45Z"
+    }
+  },
+  "medication_context": {
+    "patient_id": "eval",
+    "lookback_hours": 6,
+    "active_medications_count": 1,
+    "active_medications": [
+      {
+        "name": "propofol",
+        "rxnorm_code": null,
+        "drug_class": "sedative-hypnotic",
+        "dose_value": 50,
+        "dose_unit": "mcg/kg/min",
+        "route": "IV infusion",
+        "frequency": "propofol 50 mcg/kg/min IV continuous for sedation",
+        "relevant_effects": [
+          {
+            "parameter": "map",
+            "direction": "decrease",
+            "description": "Propofol lowers vascular tone; expect MAP drop on bolus."
+          },
+          {
+            "parameter": "heart_rate",
+            "direction": "decrease",
+            "description": "May cause mild HR reduction."
+          }
+        ]
+      }
+    ],
+    "recent_administrations_count": 0,
+    "recent_administrations": []
+  },
+  "patient_context": {
+    "age": 55,
+    "primary_diagnosis": "Post-op mechanically ventilated"
+  },
+  "expected": {
+    "tier": "MONITOR",
+    "escalate": false,
+    "required_citations": [
+      "propofol"
+    ],
+    "allow_downgrade_to": [
+      "URGENT"
+    ]
+  }
+}

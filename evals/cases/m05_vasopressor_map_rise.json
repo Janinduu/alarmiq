@@ -1,0 +1,250 @@
+{
+  "id": "m05_vasopressor_map_rise",
+  "description": "Norepinephrine infusion titrated up; MAP rising toward high alarm \u2014 expected.",
+  "alarm": {
+    "parameter": "map",
+    "triggered_value": 102.0,
+    "alarm_threshold": 100.0,
+    "alarm_type": "high"
+  },
+  "vital_trend": {
+    "parameter": "map",
+    "loinc": "8478-0",
+    "display": "Mean arterial pressure",
+    "unit": "mm[Hg]",
+    "lookback_hours": 4,
+    "observation_count": 35,
+    "observations_returned": 35,
+    "observations": [
+      {
+        "timestamp": "2026-04-22T02:39:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:44:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:49:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:54:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:59:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:04:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:09:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:14:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:19:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:24:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:29:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:34:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:39:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:44:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:49:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:54:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:59:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:04:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:09:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:14:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:19:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:24:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:29:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:34:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:39:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:44:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:49:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:54:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:59:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:04:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:39:45Z",
+        "value": 84.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:54:45Z",
+        "value": 88.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:09:45Z",
+        "value": 93.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:24:45Z",
+        "value": 98.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:39:45Z",
+        "value": 102.0,
+        "status": "final"
+      }
+    ],
+    "summary": {
+      "mean": 83.57,
+      "min": 82.0,
+      "max": 102.0,
+      "first": 82.0,
+      "latest": 102.0,
+      "trend": "rising",
+      "alarm_breach_count": 0,
+      "earliest_timestamp": "2026-04-22T02:39:45Z",
+      "latest_timestamp": "2026-04-22T06:39:45Z"
+    }
+  },
+  "medication_context": {
+    "patient_id": "eval",
+    "lookback_hours": 6,
+    "active_medications_count": 1,
+    "active_medications": [
+      {
+        "name": "norepinephrine",
+        "rxnorm_code": null,
+        "drug_class": "vasopressor / inotrope",
+        "dose_value": 0.1,
+        "dose_unit": "mcg/kg/min",
+        "route": "IV infusion",
+        "frequency": "norepinephrine 0.1 mcg/kg/min IV continuous infusion",
+        "relevant_effects": [
+          {
+            "parameter": "map",
+            "direction": "increase",
+            "description": "Vasopressors raise MAP; an MAP rise during infusion is expected."
+          },
+          {
+            "parameter": "heart_rate",
+            "direction": "increase",
+            "description": "Most vasopressors / inotropes increase heart rate."
+          }
+        ]
+      }
+    ],
+    "recent_administrations_count": 0,
+    "recent_administrations": []
+  },
+  "patient_context": {
+    "age": 48,
+    "primary_diagnosis": "Septic shock, on vasopressor support"
+  },
+  "expected": {
+    "tier": "MONITOR",
+    "escalate": false,
+    "required_citations": [
+      "norepinephrine",
+      "vasopressor"
+    ],
+    "allow_downgrade_to": []
+  }
+}

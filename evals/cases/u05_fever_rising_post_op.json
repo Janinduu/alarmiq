@@ -1,0 +1,158 @@
+{
+  "id": "u05_fever_rising_post_op",
+  "description": "Temp climbing 37.0 -> 39.6 over 60 min in post-op patient, no antipyretic or infection treatment.",
+  "alarm": {
+    "parameter": "temperature",
+    "triggered_value": 39.6,
+    "alarm_threshold": 38.5,
+    "alarm_type": "high"
+  },
+  "vital_trend": {
+    "parameter": "temperature",
+    "loinc": "8310-5",
+    "display": "Body temperature",
+    "unit": "Cel",
+    "lookback_hours": 4,
+    "observation_count": 21,
+    "observations_returned": 21,
+    "observations": [
+      {
+        "timestamp": "2026-04-22T02:39:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:54:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:09:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:24:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:39:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:54:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:09:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:24:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:39:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:54:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:09:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:24:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:39:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:39:45Z",
+        "value": 37.3,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:54:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:54:45Z",
+        "value": 37.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:09:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:09:45Z",
+        "value": 38.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:24:45Z",
+        "value": 37.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:24:45Z",
+        "value": 39.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:39:45Z",
+        "value": 39.6,
+        "status": "final"
+      }
+    ],
+    "summary": {
+      "mean": 37.34,
+      "min": 37.0,
+      "max": 39.6,
+      "first": 37.0,
+      "latest": 39.6,
+      "trend": "rising",
+      "alarm_breach_count": 1,
+      "earliest_timestamp": "2026-04-22T02:39:45Z",
+      "latest_timestamp": "2026-04-22T06:39:45Z"
+    }
+  },
+  "medication_context": {
+    "patient_id": "eval",
+    "lookback_hours": 6,
+    "active_medications_count": 0,
+    "active_medications": [],
+    "recent_administrations_count": 0,
+    "recent_administrations": []
+  },
+  "patient_context": {
+    "age": 45,
+    "primary_diagnosis": "Post-op orthopedic, day 1"
+  },
+  "expected": {
+    "tier": "URGENT",
+    "escalate": true,
+    "required_citations": [
+      "39.6",
+      "no"
+    ],
+    "allow_downgrade_to": []
+  }
+}

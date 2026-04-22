@@ -1,0 +1,347 @@
+{
+  "id": "m01_morphine_spo2_dip",
+  "description": "Post-op patient, morphine 4mg IV 20 min ago, SpO2 drifted 96 -> 91%.",
+  "alarm": {
+    "parameter": "spo2",
+    "triggered_value": 91.0,
+    "alarm_threshold": 92.0,
+    "alarm_type": "low"
+  },
+  "vital_trend": {
+    "parameter": "spo2",
+    "loinc": "2708-6",
+    "display": "Oxygen saturation",
+    "unit": "%",
+    "lookback_hours": 4,
+    "observation_count": 49,
+    "observations_returned": 49,
+    "observations": [
+      {
+        "timestamp": "2026-04-22T02:39:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:44:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:49:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:54:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:59:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:04:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:09:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:14:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:19:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:24:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:29:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:34:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:39:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:44:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:49:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:54:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:59:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:04:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:09:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:14:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:19:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:24:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:29:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:34:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:39:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:44:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:49:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:54:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:59:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:04:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:09:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:14:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:19:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:24:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:29:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:34:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:39:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:44:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:49:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:54:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:59:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:04:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:09:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:14:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:19:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:24:45Z",
+        "value": 94.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:29:45Z",
+        "value": 93.5,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:34:45Z",
+        "value": 92.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:39:45Z",
+        "value": 91.0,
+        "status": "final"
+      }
+    ],
+    "summary": {
+      "mean": 95.74,
+      "min": 91.0,
+      "max": 96.0,
+      "first": 96.0,
+      "latest": 91.0,
+      "trend": "stable",
+      "alarm_breach_count": 0,
+      "earliest_timestamp": "2026-04-22T02:39:45Z",
+      "latest_timestamp": "2026-04-22T06:39:45Z"
+    }
+  },
+  "medication_context": {
+    "patient_id": "eval",
+    "lookback_hours": 6,
+    "active_medications_count": 1,
+    "active_medications": [
+      {
+        "name": "morphine sulfate",
+        "rxnorm_code": "894378",
+        "drug_class": "opioid analgesic",
+        "dose_value": 4,
+        "dose_unit": "mg",
+        "route": "Intravenous",
+        "frequency": "morphine sulfate 4mg Intravenous \u2014 every 4 hours as needed for pain",
+        "relevant_effects": [
+          {
+            "parameter": "spo2",
+            "direction": "decrease",
+            "description": "Opioid-induced respiratory depression can lower SpO2 within 10-30 min of IV administration."
+          },
+          {
+            "parameter": "respiratory_rate",
+            "direction": "decrease",
+            "description": "Opioids reduce respiratory drive \u2014 RR may fall below baseline."
+          },
+          {
+            "parameter": "heart_rate",
+            "direction": "decrease",
+            "description": "Opioids can cause mild bradycardia."
+          }
+        ]
+      }
+    ],
+    "recent_administrations_count": 1,
+    "recent_administrations": [
+      {
+        "medication": "morphine sulfate",
+        "rxnorm_code": "894378",
+        "drug_class": "opioid analgesic",
+        "administered_at": "2026-04-22T06:19:45Z",
+        "minutes_ago": 20,
+        "dose_value": 4,
+        "dose_unit": "mg",
+        "known_vital_effects": [
+          {
+            "parameter": "spo2",
+            "direction": "decrease",
+            "description": "Opioid-induced respiratory depression can lower SpO2."
+          },
+          {
+            "parameter": "respiratory_rate",
+            "direction": "decrease",
+            "description": "Opioids reduce respiratory drive."
+          }
+        ]
+      }
+    ]
+  },
+  "patient_context": {
+    "age": 58,
+    "primary_diagnosis": "Post-operative pain following abdominal surgery"
+  },
+  "expected": {
+    "tier": "MONITOR",
+    "escalate": false,
+    "required_citations": [
+      "morphine",
+      "spo2"
+    ],
+    "allow_downgrade_to": []
+  }
+}

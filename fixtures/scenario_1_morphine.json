@@ -1,0 +1,3917 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16",
+      "resource": {
+        "resourceType": "Patient",
+        "identifier": [
+          {
+            "system": "https://alarmiq.dev/patient-id",
+            "value": "AlarmIQ-S1"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "family": "Reeves",
+            "given": [
+              "Marcus"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1968-03-14"
+      },
+      "request": {
+        "method": "POST",
+        "url": "Patient"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0",
+      "resource": {
+        "resourceType": "Encounter",
+        "status": "in-progress",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "ACUTE",
+          "display": "inpatient acute"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "period": {
+          "start": "2026-04-21T11:50:58Z"
+        },
+        "serviceType": {
+          "text": "ICU"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Encounter"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8f7d7f63-106c-4e4b-a1b6-04cf7a90de79",
+      "resource": {
+        "resourceType": "Condition",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "386661006",
+              "display": "Post-operative pain following abdominal surgery"
+            }
+          ],
+          "text": "Post-operative pain following abdominal surgery"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "onsetDateTime": "2026-04-21T11:50:58Z"
+      },
+      "request": {
+        "method": "POST",
+        "url": "Condition"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:67864d09-560a-4c6b-bc1a-30e568b6daa0",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T01:50:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:55bfb2bd-8381-4060-a520-7b303f0ab18b",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T01:55:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ca60ee51-12cd-4546-bc90-1eb8e51fed82",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:00:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:58e0df8d-95bb-4e2e-b9d4-40ef92133167",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:05:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7c11b6b2-fb95-4b41-bec2-e2398494f820",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:10:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7b9618b9-3cea-4067-ad04-c3098e3b4ed3",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:15:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4f2d490e-e2c2-4ffc-abd3-567ee47d726f",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:20:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2ac13efa-99ba-47a9-9eb2-8031df4fdbeb",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:25:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:bbd9562f-7338-4d6c-ab86-f642ae08da99",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:30:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:11fad21b-9003-4d43-892a-435df6ef2bd0",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:35:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:47d30df4-bbf0-4d07-b6ab-a9ace0ed3972",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:40:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:270b56a7-bbc7-459a-8796-5766a8603a9b",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:45:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4d63fb9d-8c18-458f-8fae-e1973d637dea",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:50:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f77041d8-8f12-428e-8873-e0d492e27700",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:55:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:641aa731-3872-4bc0-8b2b-e21c495b651f",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:00:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:90ea0ede-f2c1-4359-8e6a-52d2a92707a2",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:05:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2451043e-8ec1-441e-a6d7-ba5e81b1e677",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:10:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:68f63560-eae9-4fd5-bdd8-52d8718ae2c7",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:15:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:deb9d2c7-9a38-419a-839f-43f4f9d60b03",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:20:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:1b68c5e7-3f79-4e20-8a92-f094772caeaf",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:25:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6991605f-a222-4030-996c-7845c4709431",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:30:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cc539d3b-56fb-4d26-a477-1084b4057c9c",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:35:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:76ad8b0a-5cae-4602-911c-76f7b20be199",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:40:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:30708c9d-4504-4b4b-ba0c-2414aafb7136",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:45:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f0d4d9b8-721a-4748-a3d8-a7e3ee86ac75",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:50:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5cdc62e0-e5b0-4b2e-9038-caa2ca25c6fe",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:55:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:80dc9dfa-a856-4db5-8c21-ff26671ed084",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:00:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f8997b7c-9566-49a6-90d8-5dd10c4770ba",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:05:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:3af973bb-ec87-4d25-a374-f409cfefc051",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:10:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:725eaabe-6b19-4590-b2b7-e2d82249c185",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:15:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a61ce704-a22b-4239-b4f4-83598e01ab10",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:20:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f41fd70b-63f1-4cd6-bf80-4808b7b12c0a",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:25:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:479beac9-18c6-4673-a206-3f71ef542523",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:30:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:41caa26f-f564-4200-a8e0-0ef5b0cf44d0",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:35:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c0dabf9f-65d3-4e04-8f2a-4ab72e35ad3e",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:40:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:087dfed3-9a9c-4c96-a5c4-891d15cb33c6",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:45:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5420796a-0d9e-452f-9887-fa06e14e0d8e",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:50:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a101aa3b-4c7a-4b8c-b2ea-4196b3431969",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:55:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:79b45946-8ff9-4439-a4d7-144e4d8102a1",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:00:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:d715a18e-571c-4698-83d2-c634fba1ec03",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:05:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:86b2bdbf-5df6-424d-8678-d9591747a824",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:10:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:082c73e6-14f8-471b-9fe7-05cd7cd4335a",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:15:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2e0f3ea0-5512-48be-a601-3445f0057255",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:20:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:d4c223b2-7f9e-4fc0-a9e2-6c45003a5c95",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:25:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:592868c4-f55e-4621-85a4-dcd98f1eb377",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:30:58Z",
+        "valueQuantity": {
+          "value": 96.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:07bc5a52-aa43-42b0-ba8a-4c2fe7e0fc71",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:35:58Z",
+        "valueQuantity": {
+          "value": 94.8,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6f8fd9fc-e571-4e51-a2a7-3c2a35d79896",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:40:58Z",
+        "valueQuantity": {
+          "value": 93.5,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:57e59fe1-e4b3-4367-b517-fdfe2fb242a7",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:45:58Z",
+        "valueQuantity": {
+          "value": 92.2,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5cc348d3-24af-49b4-a16e-3eb7bba5abfa",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation in Arterial blood"
+            }
+          ],
+          "text": "Oxygen saturation in Arterial blood"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:50:58Z",
+        "valueQuantity": {
+          "value": 91.0,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2d384fce-6329-48fa-b3fb-166b0ecddaeb",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T01:50:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a34b740d-3c1c-425f-bd8c-55ccf070b0ae",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:05:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f696896a-845c-4a8a-bab7-8ccefc559215",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:20:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6047744e-a6c1-422f-95f3-f0cb6b7ce122",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:35:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:77937be4-d601-4055-9002-97bb94c67e18",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:50:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a1f1a3c6-be52-414b-a155-62ed0b97d189",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:05:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:953fd5f8-bc65-442c-b843-032a502f3cc4",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:20:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8681e482-46fe-47f0-9635-f75e65b126d9",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:35:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ba23282d-3902-4d21-8f7f-1f736c517529",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:50:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5f686c99-75cb-4676-b1b6-da3d4e0716f5",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:05:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:16dddba3-0b67-4633-a55a-c8f0bb362065",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:20:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cb1ae4b1-fae8-4de7-9c26-6420aaef111c",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:35:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:46ab536f-86c1-4c11-a49c-001290f4c428",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:50:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:0f76c5cd-1e50-437a-9af5-a8343201a16d",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:05:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2f4b27c9-8c02-46ff-8e09-d28de68ad7f3",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:20:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8c9c1b2d-b2c6-4101-8c0c-1e94227780ad",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:35:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:03155487-5d23-4cd8-993f-a9e56e001c7b",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:50:58Z",
+        "valueQuantity": {
+          "value": 78.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9620669e-f738-47cd-8ffe-9dc71e00e8e8",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T01:50:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:78517148-c372-4af9-8f42-9bd95a981b48",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:05:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:08da4dfe-dfa2-4b0d-8f19-ed0dce908307",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:20:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2a236740-78f3-4444-8543-778a673eb135",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:35:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:dbeeb20b-b101-4d16-b889-a6d636ab3455",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T02:50:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:803fe660-7a9a-431b-941b-d2c9d2f38435",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:05:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:4f631be7-c72e-4faf-8274-5e869f0b22d8",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:20:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ad489d8b-c2db-416f-8682-6b6f24ff4d05",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:35:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:1d18fc95-7d6b-4bfd-9c99-af5d695a6668",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T03:50:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:0443ea08-c576-4650-be1e-ea29a8e08b1b",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:05:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2857b9e2-abfb-45e3-9735-7b1224bd7dd8",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:20:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:158a60ce-270c-4ef1-b489-361ca5ac5385",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:35:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f52240f1-687d-4757-b8c1-9298a644d0f0",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T04:50:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:b15e79eb-d2a6-4542-9706-1e0c0b772c77",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:05:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:1d850d21-8eeb-4f54-8956-0ca85964556f",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:20:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8079e32d-72fa-46ec-b6e0-a73f907a5507",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:35:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8297c210-fa5f-4ba7-947d-9d198cb30605",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs",
+                "display": "Vital Signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9279-1",
+              "display": "Respiratory rate"
+            }
+          ],
+          "text": "Respiratory rate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "effectiveDateTime": "2026-04-22T05:50:58Z",
+        "valueQuantity": {
+          "value": 14.0,
+          "unit": "/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9cf21238-af36-4f67-a49a-6037bd09d6c2",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "894378",
+              "display": "morphine sulfate"
+            }
+          ],
+          "text": "morphine sulfate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "encounter": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "authoredOn": "2026-04-22T01:50:58Z",
+        "dosageInstruction": [
+          {
+            "text": "morphine sulfate 4mg Intravenous \u2014 every 4 hours as needed for pain",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "47625008",
+                  "display": "Intravenous"
+                }
+              ]
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 4,
+                  "unit": "mg",
+                  "system": "http://unitsofmeasure.org",
+                  "code": "mg"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "POST",
+        "url": "MedicationRequest"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a6b87716-2467-4dd7-8d3e-6d78139e5aa9",
+      "resource": {
+        "resourceType": "MedicationAdministration",
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "894378",
+              "display": "morphine sulfate"
+            }
+          ],
+          "text": "morphine sulfate"
+        },
+        "subject": {
+          "reference": "urn:uuid:8086b4d4-03e0-4f3e-ae01-e8f9827fed16"
+        },
+        "context": {
+          "reference": "urn:uuid:9677603e-9668-42ee-ba68-306b0ffe49b0"
+        },
+        "request": {
+          "reference": "urn:uuid:9cf21238-af36-4f67-a49a-6037bd09d6c2"
+        },
+        "effectiveDateTime": "2026-04-22T05:30:58Z",
+        "dosage": {
+          "dose": {
+            "value": 4,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+          }
+        }
+      },
+      "request": {
+        "method": "POST",
+        "url": "MedicationAdministration"
+      }
+    }
+  ]
+}

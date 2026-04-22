@@ -1,0 +1,300 @@
+{
+  "id": "m03_metoprolol_bradycardia",
+  "description": "Metoprolol 25mg PO twice daily; gradual HR drop to 47 bpm just below threshold.",
+  "alarm": {
+    "parameter": "heart_rate",
+    "triggered_value": 47.0,
+    "alarm_threshold": 50.0,
+    "alarm_type": "low"
+  },
+  "vital_trend": {
+    "parameter": "heart_rate",
+    "loinc": "8867-4",
+    "display": "Heart rate",
+    "unit": "/min",
+    "lookback_hours": 4,
+    "observation_count": 45,
+    "observations_returned": 45,
+    "observations": [
+      {
+        "timestamp": "2026-04-22T02:39:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:44:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:49:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:54:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:59:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:04:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:09:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:14:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:19:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:24:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:29:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:34:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:39:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:44:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:49:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:54:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:59:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:04:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:09:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:14:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:19:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:24:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:29:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:34:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:39:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:44:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:49:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:54:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:59:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:04:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:09:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:14:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:19:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:24:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:29:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:34:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:39:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:44:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:49:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:54:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:59:45Z",
+        "value": 58.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:09:45Z",
+        "value": 54.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:19:45Z",
+        "value": 51.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:29:45Z",
+        "value": 48.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:39:45Z",
+        "value": 47.0,
+        "status": "final"
+      }
+    ],
+    "summary": {
+      "mean": 60.84,
+      "min": 47.0,
+      "max": 62.0,
+      "first": 62.0,
+      "latest": 47.0,
+      "trend": "falling",
+      "alarm_breach_count": 0,
+      "earliest_timestamp": "2026-04-22T02:39:45Z",
+      "latest_timestamp": "2026-04-22T06:39:45Z"
+    }
+  },
+  "medication_context": {
+    "patient_id": "eval",
+    "lookback_hours": 6,
+    "active_medications_count": 1,
+    "active_medications": [
+      {
+        "name": "metoprolol",
+        "rxnorm_code": null,
+        "drug_class": "beta-blocker",
+        "dose_value": 25,
+        "dose_unit": "mg",
+        "route": "PO",
+        "frequency": "metoprolol 25mg PO twice daily",
+        "relevant_effects": [
+          {
+            "parameter": "heart_rate",
+            "direction": "decrease",
+            "description": "Beta-blockade reduces heart rate; expect bradycardia after administration."
+          },
+          {
+            "parameter": "map",
+            "direction": "decrease",
+            "description": "Beta-blockers can lower mean arterial pressure."
+          }
+        ]
+      }
+    ],
+    "recent_administrations_count": 0,
+    "recent_administrations": []
+  },
+  "patient_context": {
+    "age": 72,
+    "primary_diagnosis": "Chronic hypertension, rate control post-MI"
+  },
+  "expected": {
+    "tier": "MONITOR",
+    "escalate": false,
+    "required_citations": [
+      "metoprolol",
+      "beta-blocker"
+    ],
+    "allow_downgrade_to": []
+  }
+}

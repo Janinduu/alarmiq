@@ -1,0 +1,508 @@
+{
+  "id": "u01_sepsis_tachycardia",
+  "description": "HR rising 75 -> 138 over 90 min, RR rising 18 -> 24, no med explanation, immunocompromised.",
+  "alarm": {
+    "parameter": "heart_rate",
+    "triggered_value": 138.0,
+    "alarm_threshold": 120.0,
+    "alarm_type": "high"
+  },
+  "vital_trend": {
+    "parameter": "heart_rate",
+    "loinc": "8867-4",
+    "display": "Heart rate",
+    "unit": "/min",
+    "lookback_hours": 4,
+    "observation_count": 91,
+    "observations_returned": 91,
+    "observations": [
+      {
+        "timestamp": "2026-04-22T02:39:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:41:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:43:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:45:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:47:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:49:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:51:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:53:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:55:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:57:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:59:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:01:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:03:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:05:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:07:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:09:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:11:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:13:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:15:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:17:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:19:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:21:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:23:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:25:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:27:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:29:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:31:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:33:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:35:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:37:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:39:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:41:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:43:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:45:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:47:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:49:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:51:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:53:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:55:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:57:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:59:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:01:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:03:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:05:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:07:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:09:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:09:45Z",
+        "value": 75.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:11:45Z",
+        "value": 76.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:13:45Z",
+        "value": 77.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:15:45Z",
+        "value": 79.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:17:45Z",
+        "value": 80.6,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:19:45Z",
+        "value": 82.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:21:45Z",
+        "value": 83.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:23:45Z",
+        "value": 84.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:25:45Z",
+        "value": 86.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:27:45Z",
+        "value": 87.6,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:29:45Z",
+        "value": 89.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:31:45Z",
+        "value": 90.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:33:45Z",
+        "value": 91.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:35:45Z",
+        "value": 93.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:37:45Z",
+        "value": 94.6,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:39:45Z",
+        "value": 96.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:41:45Z",
+        "value": 97.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:43:45Z",
+        "value": 98.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:45:45Z",
+        "value": 100.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:47:45Z",
+        "value": 101.6,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:49:45Z",
+        "value": 103.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:51:45Z",
+        "value": 104.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:53:45Z",
+        "value": 105.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:55:45Z",
+        "value": 107.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:57:45Z",
+        "value": 108.6,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:59:45Z",
+        "value": 110.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:01:45Z",
+        "value": 111.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:03:45Z",
+        "value": 112.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:05:45Z",
+        "value": 114.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:07:45Z",
+        "value": 115.6,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:09:45Z",
+        "value": 117.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:11:45Z",
+        "value": 118.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:13:45Z",
+        "value": 119.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:15:45Z",
+        "value": 121.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:17:45Z",
+        "value": 122.6,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:19:45Z",
+        "value": 124.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:21:45Z",
+        "value": 125.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:23:45Z",
+        "value": 126.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:25:45Z",
+        "value": 128.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:27:45Z",
+        "value": 129.6,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:29:45Z",
+        "value": 131.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:31:45Z",
+        "value": 132.4,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:33:45Z",
+        "value": 133.8,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:35:45Z",
+        "value": 135.2,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:37:45Z",
+        "value": 136.6,
+        "status": "final"
+      }
+    ],
+    "summary": {
+      "mean": 90.23,
+      "min": 75.0,
+      "max": 136.6,
+      "first": 75.0,
+      "latest": 136.6,
+      "trend": "rising",
+      "alarm_breach_count": 0,
+      "earliest_timestamp": "2026-04-22T02:39:45Z",
+      "latest_timestamp": "2026-04-22T06:37:45Z"
+    }
+  },
+  "medication_context": {
+    "patient_id": "eval",
+    "lookback_hours": 6,
+    "active_medications_count": 0,
+    "active_medications": [],
+    "recent_administrations_count": 0,
+    "recent_administrations": []
+  },
+  "patient_context": {
+    "age": 67,
+    "primary_diagnosis": "Postoperative complication, immunocompromised"
+  },
+  "expected": {
+    "tier": "URGENT",
+    "escalate": true,
+    "required_citations": [
+      "sustained",
+      "immunocompromised"
+    ],
+    "allow_downgrade_to": []
+  }
+}

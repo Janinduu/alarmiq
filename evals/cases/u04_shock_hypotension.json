@@ -1,0 +1,258 @@
+{
+  "id": "u04_shock_hypotension",
+  "description": "MAP 72 -> 52 over 60 min with no vasoactive or sedative drug on board.",
+  "alarm": {
+    "parameter": "map",
+    "triggered_value": 52.0,
+    "alarm_threshold": 65.0,
+    "alarm_type": "low"
+  },
+  "vital_trend": {
+    "parameter": "map",
+    "loinc": "8478-0",
+    "display": "Mean arterial pressure",
+    "unit": "mm[Hg]",
+    "lookback_hours": 4,
+    "observation_count": 41,
+    "observations_returned": 41,
+    "observations": [
+      {
+        "timestamp": "2026-04-22T02:39:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:44:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:49:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:54:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T02:59:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:04:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:09:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:14:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:19:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:24:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:29:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:34:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:39:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:44:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:49:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:54:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T03:59:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:04:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:09:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:14:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:19:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:24:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:29:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:34:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:39:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:44:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:49:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:54:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T04:59:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:04:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:09:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:14:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:19:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:24:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:29:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:34:45Z",
+        "value": 72.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:39:45Z",
+        "value": 68.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T05:54:45Z",
+        "value": 62.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:09:45Z",
+        "value": 58.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:24:45Z",
+        "value": 54.0,
+        "status": "final"
+      },
+      {
+        "timestamp": "2026-04-22T06:39:45Z",
+        "value": 52.0,
+        "status": "final"
+      }
+    ],
+    "summary": {
+      "mean": 70.39,
+      "min": 52.0,
+      "max": 72.0,
+      "first": 72.0,
+      "latest": 52.0,
+      "trend": "falling",
+      "alarm_breach_count": 3,
+      "earliest_timestamp": "2026-04-22T02:39:45Z",
+      "latest_timestamp": "2026-04-22T06:39:45Z"
+    }
+  },
+  "medication_context": {
+    "patient_id": "eval",
+    "lookback_hours": 6,
+    "active_medications_count": 0,
+    "active_medications": [],
+    "recent_administrations_count": 0,
+    "recent_administrations": []
+  },
+  "patient_context": {
+    "age": 71,
+    "primary_diagnosis": "Post-abdominal surgery, day 2"
+  },
+  "expected": {
+    "tier": "URGENT",
+    "escalate": true,
+    "required_citations": [
+      "sustained",
+      "no"
+    ],
+    "allow_downgrade_to": []
+  }
+}

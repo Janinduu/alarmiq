@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: alarmiq
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /mcp
+    envVars:
+      - key: LLM_PROVIDER
+        value: github
+      - key: GITHUB_MODEL
+        value: openai/gpt-4o-mini
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash-lite
+      - key: ANTHROPIC_MODEL
+        value: claude-sonnet-4-6
+      - key: FHIR_BASE_URL
+        value: https://hapi.fhir.org/baseR4
+      - key: LOG_LEVEL
+        value: INFO
+      # Secret env vars must be set manually in the Render dashboard:
+      #   GITHUB_TOKEN  (required for LLM_PROVIDER=github)
+      #   GEMINI_API_KEY  (required if LLM_PROVIDER=gemini)
+      #   ANTHROPIC_API_KEY  (required if LLM_PROVIDER=claude)
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
